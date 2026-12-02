@@ -44,7 +44,7 @@ From the original request (2026-11-13):
    - It is an app in the launcher (APPLaunch) menu: a `.desktop` entry in `/usr/share/APPLaunch/applications`.
    - ESC returns to the menu. The launcher hands the framebuffer to the app while it runs.
 
-## Current phase: v0.3.0, three targets on hardware
+## Current phase: v0.3.1, three targets on hardware
 
 - 36 host tests pass. The estimator test replays a real 2.5 h print from the user's Hi.
 - The screens are rendered on the PC with the same code.
@@ -77,6 +77,7 @@ From the original request (2026-11-13):
   - **The user checked it on the device (2026-11-23): "Tudo perfeito"**: the menu entry, both pages, the keys, the chime.
 - **v0.3.0 released (2026-11-23):** the CardputerZero app (`.deb` in the release).
   - Another Raspberry Pi on the user's LAN answers SSH with the same login and is not the CardputerZero: check for `/usr/share/APPLaunch` and `/dev/fb0` (320 × 170) before installing.
+- **v0.3.1 released (2026-12-02):** the CardputerZero launcher icon in the family pattern (ET-01, SP-01); no change in behaviour.
 
 ## Commands
 

@@ -10,7 +10,7 @@ When the job ends it **alerts**: the screen flashes, and it plays a chime if a s
 
 ![HM-01 on an AtomS3R, upright and tilted](docs/img/hero.png)
 
-> **Status: v0.3.0: the CardputerZero app joins the AtomS3R and CoreS3 builds.**
+> **Status: v0.3.1: the CardputerZero app joins the AtomS3R and CoreS3 builds; its launcher icon now matches the family.**
 > - The firmware's logic passes 36 unit tests on the host.
 > - The parser and the ETA are checked against a real 2.5 h print on a Creality Hi, replayed in the tests.
 > - On an AtomS3R it boots, reads the IMU and answers the console. The tilt angle matched claude-monitor's in the same position.

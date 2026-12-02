@@ -4,6 +4,18 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-02
+
+The CardputerZero's launcher icon matches the other CardputerZero apps. The firmware and the app are unchanged in
+behaviour; the splash shows the new version.
+
+### Changed
+
+- The CardputerZero launcher icon follows the pattern of the other CardputerZero apps (ET-01 EPaperTagManager,
+  SP-01 SDRPlayer): a graphite tile with 45° cuts, `HM-01` knocked out of a yellow band, the dashboard's segment
+  ring around a nozzle over the print, and a yellow livery stroke. It replaces the round ring with "HM". Its alpha
+  comes from the icon drawn at 4× on black and on white, so its edges are smooth.
+
 ## [0.3.0] - 2026-11-23
 
 A third target, run on hardware next to the Creality Hi: the **M5Stack CardputerZero**, a Linux handheld. HM-01 is an app in its launcher menu.
@@ -101,7 +113,8 @@ Known limitations:
 - `tools/previews.py`: renders every screen with the firmware's drawing code into `docs/img`.
 - CI: unit tests and firmware build on every push; release with the binaries on a version tag.
 
-[Unreleased]: https://github.com/icefoxj/CrealityHiMonitor/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/icefoxj/CrealityHiMonitor/compare/v0.3.1...HEAD
+[0.3.1]: https://github.com/icefoxj/CrealityHiMonitor/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/icefoxj/CrealityHiMonitor/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/icefoxj/CrealityHiMonitor/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/icefoxj/CrealityHiMonitor/releases/tag/v0.1.0
